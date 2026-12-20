@@ -1,0 +1,12 @@
+.env*
+films/
+sheets/
+cache/
+dist/
+.vercel/
+node_modules/
+pipeline/
+tests/
+*.key
+*.pem
+*.log

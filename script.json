@@ -1,0 +1,208 @@
+{
+  "raja": [
+    {
+      "start": 5.12,
+      "end": 7.95,
+      "character": "Vishwamitra",
+      "emotion": "furious",
+      "hi": "राजन! मेरा तप भंग कर दिया!",
+      "en": "King! You broke my penance!"
+    },
+    {
+      "start": 8.12,
+      "end": 10.88,
+      "character": "Harishchandra",
+      "emotion": "pleading",
+      "hi": "ऋषिवर, मुझे क्षमा करें।",
+      "en": "Forgive me, revered sage."
+    },
+    {
+      "start": 11.22,
+      "end": 13.95,
+      "character": "Vishwamitra",
+      "emotion": "scornful",
+      "hi": "क्षमा? क्या दोगे तुम?",
+      "en": "Forgiveness? What will you give me?"
+    },
+    {
+      "start": 14.12,
+      "end": 16.58,
+      "character": "Harishchandra",
+      "emotion": "earnest",
+      "hi": "जो माँगें, ऋषिवर।",
+      "en": "Whatever you ask, my lord."
+    },
+    {
+      "start": 16.77,
+      "end": 19.45,
+      "character": "Vishwamitra",
+      "emotion": "challenging",
+      "hi": "अपना राजपाट भी?",
+      "en": "Even your kingdom?"
+    },
+    {
+      "start": 20.25,
+      "end": 23.6,
+      "character": "Harishchandra",
+      "emotion": "resolute",
+      "hi": "आज से ये सारा राज्य आपका है।",
+      "en": "From this day, the whole kingdom is yours."
+    },
+    {
+      "start": 24.45,
+      "end": 26.98,
+      "character": "Vishwamitra",
+      "emotion": "stern",
+      "hi": "तो चलो, राजन।",
+      "en": "Come then, King."
+    },
+    {
+      "start": 27.35,
+      "end": 30.42,
+      "character": "Vishwamitra",
+      "emotion": "ominous",
+      "hi": "अभी दक्षिणा बाकी है।",
+      "en": "You still owe me an offering."
+    }
+  ],
+  "moon": [
+    {
+      "start": 0.3,
+      "end": 2.25,
+      "character": "Gunner",
+      "emotion": "eager",
+      "hi": "तोप तैयार है!",
+      "en": "The cannon is ready!"
+    },
+    {
+      "start": 2.46,
+      "end": 4.93,
+      "character": "Captain",
+      "emotion": "commanding",
+      "hi": "निशाना चाँद पर! दागो!",
+      "en": "Aim for the Moon! Fire!"
+    },
+    {
+      "start": 6.18,
+      "end": 8.08,
+      "character": "Gunner",
+      "emotion": "excited",
+      "hi": "वो चली!",
+      "en": "There she goes!"
+    },
+    {
+      "start": 9.1,
+      "end": 12.82,
+      "character": "Moon",
+      "emotion": "curious",
+      "hi": "अरे, ये क्या उड़ता आ रहा है?",
+      "en": "What’s that flying towards me?"
+    },
+    {
+      "start": 15.45,
+      "end": 18.16,
+      "character": "Moon",
+      "emotion": "amused",
+      "hi": "अच्छा! मेहमान हैं!",
+      "en": "Oh! Visitors!"
+    },
+    {
+      "start": 18.55,
+      "end": 21.04,
+      "character": "Moon",
+      "emotion": "alarmed",
+      "hi": "अरे, धीरे! धीरे!",
+      "en": "Hey, slow down! Slow down!"
+    },
+    {
+      "start": 21.48,
+      "end": 23.42,
+      "character": "Moon",
+      "emotion": "pained",
+      "hi": "हाय, मेरी आँख!",
+      "en": "Ow! My eye!"
+    },
+    {
+      "start": 23.55,
+      "end": 26,
+      "character": "Moon",
+      "emotion": "indignant",
+      "hi": "दरवाज़ा नहीं दिखा?",
+      "en": "Didn’t you see the door?"
+    }
+  ],
+  "train": [
+    {
+      "start": 2.08,
+      "end": 4.13,
+      "character": "Bandit",
+      "emotion": "threatening",
+      "hi": "हिलना मत! हाथ ऊपर!",
+      "en": "Freeze! Hands up!"
+    },
+    {
+      "start": 4.31,
+      "end": 6.42,
+      "character": "Operator",
+      "emotion": "terrified",
+      "hi": "क्या चाहते हो?",
+      "en": "What do you want?"
+    },
+    {
+      "start": 6.54,
+      "end": 9.95,
+      "character": "Bandit",
+      "emotion": "commanding",
+      "hi": "बैठो। गाड़ी रुकवाओ।",
+      "en": "Sit down. Stop that train."
+    },
+    {
+      "start": 10.08,
+      "end": 12.99,
+      "character": "Operator",
+      "emotion": "anxious",
+      "hi": "पर यहाँ तो गाड़ी नहीं रुकती!",
+      "en": "But the train doesn’t stop here!"
+    },
+    {
+      "start": 13.18,
+      "end": 15.7,
+      "character": "Bandit",
+      "emotion": "menacing",
+      "hi": "आज रुकेगी।",
+      "en": "Today it will."
+    },
+    {
+      "start": 16.07,
+      "end": 18.92,
+      "character": "Operator",
+      "emotion": "shaking",
+      "hi": "लो, तार भेज दिया।",
+      "en": "There. I’ve sent the signal."
+    },
+    {
+      "start": 20.04,
+      "end": 22.52,
+      "character": "Lookout",
+      "emotion": "hushed",
+      "hi": "झुक जाओ!",
+      "en": "Get down!"
+    },
+    {
+      "start": 23.43,
+      "end": 25.72,
+      "character": "Lookout",
+      "emotion": "urgent",
+      "hi": "गाड़ी रुक गई!",
+      "en": "The train’s stopped!"
+    },
+    {
+      "start": 25.86,
+      "end": 27.98,
+      "character": "Bandit",
+      "emotion": "stern",
+      "hi": "चलो, बाहर!",
+      "en": "Outside! Move!"
+    }
+  ]
+}

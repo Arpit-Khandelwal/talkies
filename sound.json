@@ -1,0 +1,85 @@
+{
+  "raja": {
+    "offset": 256,
+    "duration": 31,
+    "effects": [
+      [
+        "Dry wood fire crackling in the open air, gentle hiss and little sparks, no voices",
+        6,
+        [5, 11, 17, 23],
+        -33
+      ],
+      [
+        "Metal crown and gold jewelry jingling as they change hands, delicate clinks",
+        2,
+        [11.7, 17.9],
+        -25
+      ],
+      [
+        "Sudden burst of ritual fire whooshing, low rumble and crackling flames",
+        3,
+        [23.3],
+        -22
+      ]
+    ],
+    "music": "Indian mythological drama, intimate acoustic score, ominous low tanpura drone, expressive bowed sarangi lament with sparse tabla and a single resonant temple bell, tension rises then resolves solemnly. No singing."
+  },
+  "moon": {
+    "offset": 344,
+    "duration": 26,
+    "effects": [
+      [
+        "Huge antique cannon blast, single explosive report immediately, low rumble fading into the distance",
+        2,
+        [5.05],
+        -20
+      ],
+      [
+        "Victorian crowd applauding and cheering outdoors, no words",
+        3,
+        [5.78],
+        -27
+      ],
+      [
+        "An object whistling through the air faster and faster, high rising whistle",
+        3,
+        [18.25],
+        -25
+      ],
+      [
+        "Comical metal bonk with a hollow springy boing, immediate impact",
+        1.6,
+        [21.17],
+        -18
+      ]
+    ],
+    "music": "Playful whimsical silent comedy score, piano, pizzicato strings and clarinet in a quick waltz. Big flourish opening, delicate celesta twinkles in the middle, sudden comic finale. Instrumental."
+  },
+  "train": {
+    "offset": 12,
+    "duration": 28,
+    "effects": [
+      [
+        "A wooden door rattles open and heavy boots scuffle on floorboards",
+        2,
+        [0.95],
+        -24
+      ],
+      [
+        "Metallic telegraph key tapping Morse code in a wooden railway station",
+        3,
+        [0, 12.5],
+        -26
+      ],
+      [
+        "Old steam locomotive rolling past the window, wheels clattering on rails then brakes squealing",
+        9,
+        [8.77],
+        -26
+      ],
+      ["Distant steam train whistle and release of steam", 4, [20.2], -25],
+      ["Wooden chair scrapes along floor", 1.5, [6.9, 25], -27]
+    ],
+    "music": "Tense silent western robbery score, low staccato strings and dry upright piano, clocklike pulse gaining speed and tension, sparse muted trumpet, end on a dramatic chord. No singing."
+  }
+}
