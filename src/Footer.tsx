@@ -1,6 +1,7 @@
 import React, { useRef } from "react";
 import { Heart, Info, X, ArrowUpRight } from "lucide-react";
 import { films } from "./films";
+const repository = "https://github.com/Arpit-Khandelwal/talkies";
 const profile = "https://x.com/arpitkhandelwa3";
 const credits = { raja: 357, moon: 297, train: 367 };
 export default function Footer() {
@@ -22,6 +23,15 @@ export default function Footer() {
         Built with Codex by{" "}
         <a href={profile} target="_blank" rel="noopener noreferrer">
           Arpit
+        </a>
+        <span aria-hidden="true"> · </span>
+        <a
+          className="repo-link"
+          href={repository}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub <ArrowUpRight size={15} aria-hidden />
         </a>
       </span>
       <button
@@ -92,6 +102,14 @@ export default function Footer() {
             Footage from the Internet Archive. Stock voices, effects and music
             generated with ElevenLabs and mixed with FFmpeg.
           </p>
+          <a
+            className="repo-link"
+            href={repository}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View source on GitHub <ArrowUpRight size={16} aria-hidden />
+          </a>
         </article>
       </dialog>
       <dialog
